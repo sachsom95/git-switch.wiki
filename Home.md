@@ -1,1 +1,3 @@
-Welcome to the git-switch wiki!
+### Welcome to the git-switch wiki!
+---
+
