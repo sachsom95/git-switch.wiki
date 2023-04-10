@@ -1,0 +1,2 @@
+### ESLint
+Linter allows us to ensure our code has best practices, maintain consistency and catch errors. With ESLint we can create our own custom implementation. Linter basically allows us to do static code analysis.
